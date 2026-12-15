@@ -1,0 +1,26 @@
+# python / uv
+backend/.venv/
+mcp/.venv/
+agent/.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+backend/.env
+agent/.env
+mcp/.env
+agent/data/
+# 服务器连接信息与部署记录（含密码/密钥，不提交）
+服务器环境/
+# 密钥文件
+*.pem
+*.key
+
+# node
+frontend/node_modules/
+frontend/dist/
+frontend/screenshots/
+
+# misc
+.DS_Store
+*.log
+.vscode/

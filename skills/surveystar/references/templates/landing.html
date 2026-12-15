@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>产品介绍</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color: #1f2430; background: #f4f6fb; line-height: 1.7; }
+    .hero { background: linear-gradient(135deg, #5452d6, #8b5cf6); color: #fff; padding: 56px 20px 48px; text-align: center; }
+    .hero h1 { margin: 0 0 12px; font-size: 30px; }
+    .hero p { margin: 0 auto; max-width: 640px; opacity: 0.92; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 32px 20px 48px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .card { background: #fff; border-radius: 14px; padding: 20px; box-shadow: 0 2px 12px rgba(31, 36, 48, 0.06); }
+    .card h2 { margin: 0 0 8px; font-size: 17px; }
+    .card p { margin: 0; color: #667085; font-size: 14px; }
+    .cta { text-align: center; margin-top: 32px; }
+    .cta a { display: inline-block; background: #5452d6; color: #fff; padding: 12px 28px; border-radius: 999px; text-decoration: none; font-weight: 600; }
+    footer { text-align: center; color: #98a2b3; font-size: 13px; padding: 0 20px 32px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>产品名称</h1>
+    <p>一句话说明产品价值：帮助团队更高效地完成核心工作。</p>
+  </header>
+
+  <main class="wrap">
+    <section class="grid" aria-label="核心特点">
+      <article class="card">
+        <h2>特点一</h2>
+        <p>用简洁的描述介绍第一个核心能力。</p>
+      </article>
+      <article class="card">
+        <h2>特点二</h2>
+        <p>用简洁的描述介绍第二个核心能力。</p>
+      </article>
+      <article class="card">
+        <h2>特点三</h2>
+        <p>用简洁的描述介绍第三个核心能力。</p>
+      </article>
+    </section>
+
+    <div class="cta">
+      <a href="https://example.com/contact" target="_blank" rel="noopener">立即了解</a>
+    </div>
+  </main>
+
+  <footer>© 2026 产品名称</footer>
+</body>
+</html>
